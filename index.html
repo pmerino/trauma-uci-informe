@@ -3338,7 +3338,7 @@ h3 { font-size: 1.15em; }
     <div>
     <div class="quarto-title-meta-heading">Fecha de publicación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">17 de diciembre de 2026</p>
+      <p class="date">19 de diciembre de 2026</p>
     </div>
   </div>
   
@@ -3388,10 +3388,14 @@ h3 { font-size: 1.15em; }
 </thead>
 <tbody>
 <tr class="odd">
+<td>19 de diciembre de 2026</td>
+<td>Se añade la Tabla 12a, con la edad, el sexo, el APACHE II y el ISS de cada fenotipo (apartado 4.2). La tabla de evolución por fenotipo pasa a llamarse 12b</td>
+</tr>
+<tr class="even">
 <td>17 de diciembre de 2026</td>
 <td>Material y métodos pasa al principio, con el motivo de cada paso y de cada prueba. Todas las tablas y figuras llevan explicación. Se añade un índice al inicio. Los datos y los resultados son los mismos</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>16 de diciembre de 2026</td>
 <td>Primera versión publicada, con 188 pacientes e ingresos hasta 2026</td>
 </tr>
@@ -4367,10 +4371,148 @@ h3 { font-size: 1.15em; }
 <section id="sec-r-fenotipos" class="level2" data-number="4.2">
 <h2 data-number="4.2" class="anchored" data-anchor-id="sec-r-fenotipos"><span class="header-section-number">4.2</span> ¿Evoluciona distinto cada fenotipo?</h2>
 <p>Es la pregunta de la propuesta en su forma más directa. Aquí todavía <strong>no</strong> se tiene en cuenta que unos grupos puedan ser más mayores o estar más graves que otros.</p>
+<p>La Tabla 12a muestra cómo es cada grupo al ingreso y la 12b, cómo evoluciona.</p>
 <div class="cell">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
-<caption><strong>Tabla 12.</strong> Evolución por fenotipo, sin ajustar por edad ni gravedad. Días libres, SOFA de ingreso y días de UCI: mediana (P25-P75).</caption>
+<caption><strong>Tabla 12a.</strong> Características al ingreso de cada fenotipo. Edad, APACHE II e ISS: mediana (P25-P75). El APACHE II falta en 2 pacientes.</caption>
+<colgroup>
+<col style="width: 10%">
+<col style="width: 25%">
+<col style="width: 5%">
+<col style="width: 14%">
+<col style="width: 15%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Versión</th>
+<th style="text-align: left;">Grupo</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">Edad, años</th>
+<th style="text-align: right;">Mujeres</th>
+<th style="text-align: right;">APACHE II</th>
+<th style="text-align: right;">ISS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">F1</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">58 (39-67)</td>
+<td style="text-align: right;">12 (24,5 %)</td>
+<td style="text-align: right;">12 (9-16)</td>
+<td style="text-align: right;">16 (13-20)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">F2</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">56 (44-68)</td>
+<td style="text-align: right;">8 (26,7 %)</td>
+<td style="text-align: right;">10 (9-16)</td>
+<td style="text-align: right;">16 (10-17)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">F3</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">57 (48-76)</td>
+<td style="text-align: right;">2 (15,4 %)</td>
+<td style="text-align: right;">17 (12-22)</td>
+<td style="text-align: right;">17 (16-24)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">F4</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">49 (41-77)</td>
+<td style="text-align: right;">5 (62,5 %)</td>
+<td style="text-align: right;">15 (13-21)</td>
+<td style="text-align: right;">22 (21-26)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">F5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">61 (41-64)</td>
+<td style="text-align: right;">0 (0,0 %)</td>
+<td style="text-align: right;">17 (14-17)</td>
+<td style="text-align: right;">29 (28-29)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">Fuera de F1-F5</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">53 (44-75)</td>
+<td style="text-align: right;">32 (37,6 %)</td>
+<td style="text-align: right;">12 (8-17)</td>
+<td style="text-align: right;">13 (9-20)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">Controlado</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">51 (42-68)</td>
+<td style="text-align: right;">35 (31,0 %)</td>
+<td style="text-align: right;">11 (8-16)</td>
+<td style="text-align: right;">16 (9-20)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">Inflamatorio</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">56 (43-68)</td>
+<td style="text-align: right;">15 (34,9 %)</td>
+<td style="text-align: right;">12 (9-17)</td>
+<td style="text-align: right;">16 (9-22)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">Coagulopático</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">60 (48-76)</td>
+<td style="text-align: right;">4 (20,0 %)</td>
+<td style="text-align: right;">16 (12-22)</td>
+<td style="text-align: right;">16 (9-24)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">Tromboinflamatorio</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">76 (66-80)</td>
+<td style="text-align: right;">5 (41,7 %)</td>
+<td style="text-align: right;">17 (12-21)</td>
+<td style="text-align: right;">18 (15-28)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Todos</td>
+<td style="text-align: right;">188</td>
+<td style="text-align: right;">56 (43-73)</td>
+<td style="text-align: right;">59 (31,4 %)</td>
+<td style="text-align: right;">12 (9-17)</td>
+<td style="text-align: right;">16 (9-22)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="como-se-lee">
+<p>Cada fila es un grupo. Compare las columnas de arriba abajo, con la última fila como referencia de toda la cohorte. Un mismo paciente aparece dos veces: una en su grupo de la versión A y otra en su perfil de la versión B. En los grupos pequeños, como F4 (8) y F5 (3), la mediana depende de muy pocos pacientes.</p>
+</div>
+<div class="lectura-clinica">
+<p><strong>Los perfiles B se parecen en el ISS y difieren en la edad y el APACHE II.</strong> El ISS mediano está entre 16 y 18 en los cuatro. En cambio, los 32 pacientes con coagulopatía (perfiles coagulopático y tromboinflamatorio) tienen una mediana de 66 años, frente a 52 en el resto, y un APACHE II de 17 frente a 12.</p>
+<p><strong>Qué supone.</strong> Parte de su peor evolución en la Tabla 12b puede deberse a que son mayores. Por eso el contraste principal se hace con modelos que tienen en cuenta la edad y el ISS (apartado <a href="#sec-r-bio" class="quarto-xref">4.3</a>). También encaja con los fármacos: 9 de los 13 pacientes anticoagulados o con doble tratamiento están en estos dos perfiles.</p>
+<p><strong>En la versión A</strong>, F4 y F5 tienen el ISS más alto porque se definen por tener dos o más regiones graves. F3, el grupo aislado con coagulopatía, repite lo visto en la versión B: ISS parecido al de F1 y F2, y APACHE II más alto.</p>
+<p><strong>Hasta dónde llega.</strong> La tabla es descriptiva y no lleva contrastes. El APACHE II no forma parte de los modelos, que ajustan por edad e ISS; aquí sirve para describir la gravedad al ingreso.</p>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption><strong>Tabla 12b.</strong> Evolución por fenotipo, sin ajustar por edad ni gravedad. Días libres, SOFA de ingreso y días de UCI: mediana (P25-P75).</caption>
 <colgroup>
 <col style="width: 9%">
 <col style="width: 22%">
@@ -5108,12 +5250,12 @@ h3 { font-size: 1.15em; }
 </tr>
 <tr class="even">
 <td>Los perfiles con coagulopatía tienen mayor mortalidad, sin ajustar</td>
-<td>Tabla 12</td>
+<td>Tabla 12b</td>
 <td>«La coagulopatía causa mayor mortalidad»: falta ajustar y separar los fármacos</td>
 </tr>
 <tr class="odd">
 <td>F5 no se puede evaluar</td>
-<td>Tabla 12</td>
+<td>Tabla 12b</td>
 <td>«F5 no tiene peor pronóstico»</td>
 </tr>
 <tr class="even">
