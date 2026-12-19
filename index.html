@@ -3389,7 +3389,7 @@ h3 { font-size: 1.15em; }
 <tbody>
 <tr class="odd">
 <td>19 de diciembre de 2026</td>
-<td>Se añade la Tabla 12a, con la edad, el sexo, el APACHE II y el ISS de cada fenotipo (apartado 4.2). La tabla de evolución por fenotipo pasa a llamarse 12b</td>
+<td>Se añade la Tabla 12a, con la edad, el sexo, el APACHE II, el ISS y la lesión grave más frecuente (TCE, tórax, etc.) de cada fenotipo (apartado 4.2). La tabla de evolución por fenotipo pasa a llamarse 12b</td>
 </tr>
 <tr class="even">
 <td>17 de diciembre de 2026</td>
@@ -4375,15 +4375,16 @@ h3 { font-size: 1.15em; }
 <div class="cell">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
-<caption><strong>Tabla 12a.</strong> Características al ingreso de cada fenotipo. Edad, APACHE II e ISS: mediana (P25-P75). El APACHE II falta en 2 pacientes.</caption>
+<caption><strong>Tabla 12a.</strong> Características al ingreso de cada fenotipo. Edad, APACHE II e ISS: mediana (P25-P75). Lesión grave más frecuente: región con AIS ≥ 3 que más se repite en el grupo, con el número y el porcentaje de pacientes que la tienen. El APACHE II falta en 2 pacientes.</caption>
 <colgroup>
+<col style="width: 7%">
+<col style="width: 17%">
+<col style="width: 3%">
 <col style="width: 10%">
-<col style="width: 25%">
-<col style="width: 5%">
-<col style="width: 14%">
-<col style="width: 15%">
-<col style="width: 14%">
-<col style="width: 14%">
+<col style="width: 11%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 30%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -4394,6 +4395,7 @@ h3 { font-size: 1.15em; }
 <th style="text-align: right;">Mujeres</th>
 <th style="text-align: right;">APACHE II</th>
 <th style="text-align: right;">ISS</th>
+<th style="text-align: left;">Lesión grave más frecuente</th>
 </tr>
 </thead>
 <tbody>
@@ -4405,6 +4407,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">12 (24,5 %)</td>
 <td style="text-align: right;">12 (9-16)</td>
 <td style="text-align: right;">16 (13-20)</td>
+<td style="text-align: left;">Tórax: 31 (63,3 %)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">A</td>
@@ -4414,6 +4417,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">8 (26,7 %)</td>
 <td style="text-align: right;">10 (9-16)</td>
 <td style="text-align: right;">16 (10-17)</td>
+<td style="text-align: left;">TCE: 14 (46,7 %)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">A</td>
@@ -4423,6 +4427,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">2 (15,4 %)</td>
 <td style="text-align: right;">17 (12-22)</td>
 <td style="text-align: right;">17 (16-24)</td>
+<td style="text-align: left;">TCE y tórax: 4 (30,8 %) cada una</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">A</td>
@@ -4432,6 +4437,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">5 (62,5 %)</td>
 <td style="text-align: right;">15 (13-21)</td>
 <td style="text-align: right;">22 (21-26)</td>
+<td style="text-align: left;">Tórax: 8 (100,0 %)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">A</td>
@@ -4441,6 +4447,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">0 (0,0 %)</td>
 <td style="text-align: right;">17 (14-17)</td>
 <td style="text-align: right;">29 (28-29)</td>
+<td style="text-align: left;">TCE: 3 (100,0 %)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">A</td>
@@ -4450,6 +4457,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">32 (37,6 %)</td>
 <td style="text-align: right;">12 (8-17)</td>
 <td style="text-align: right;">13 (9-20)</td>
+<td style="text-align: left;">Tórax: 41 (48,2 %)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">B</td>
@@ -4459,6 +4467,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">35 (31,0 %)</td>
 <td style="text-align: right;">11 (8-16)</td>
 <td style="text-align: right;">16 (9-20)</td>
+<td style="text-align: left;">Tórax: 65 (57,5 %)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">B</td>
@@ -4468,6 +4477,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">15 (34,9 %)</td>
 <td style="text-align: right;">12 (9-17)</td>
 <td style="text-align: right;">16 (9-22)</td>
+<td style="text-align: left;">Tórax: 20 (46,5 %)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">B</td>
@@ -4477,6 +4487,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">4 (20,0 %)</td>
 <td style="text-align: right;">16 (12-22)</td>
 <td style="text-align: right;">16 (9-24)</td>
+<td style="text-align: left;">Tórax: 7 (35,0 %)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">B</td>
@@ -4486,6 +4497,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">5 (41,7 %)</td>
 <td style="text-align: right;">17 (12-21)</td>
 <td style="text-align: right;">18 (15-28)</td>
+<td style="text-align: left;">TCE: 7 (58,3 %)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"></td>
@@ -4495,6 +4507,7 @@ h3 { font-size: 1.15em; }
 <td style="text-align: right;">59 (31,4 %)</td>
 <td style="text-align: right;">12 (9-17)</td>
 <td style="text-align: right;">16 (9-22)</td>
+<td style="text-align: left;">Tórax: 98 (52,1 %)</td>
 </tr>
 </tbody>
 </table>
@@ -4502,11 +4515,13 @@ h3 { font-size: 1.15em; }
 </div>
 <div class="como-se-lee">
 <p>Cada fila es un grupo. Compare las columnas de arriba abajo, con la última fila como referencia de toda la cohorte. Un mismo paciente aparece dos veces: una en su grupo de la versión A y otra en su perfil de la versión B. En los grupos pequeños, como F4 (8) y F5 (3), la mediana depende de muy pocos pacientes.</p>
+<p>La última columna indica la región con lesión grave (AIS ≥ 3) más repetida en el grupo. «TCE» es la región de cabeza y cuello de la Tabla 11. Un paciente con dos regiones graves cuenta en las dos, así que los porcentajes de las distintas regiones no suman 100. Ejemplo: en F1, «Tórax: 31 (63,3 %)» significa que esa proporción de los pacientes de F1 tiene una lesión torácica con AIS ≥ 3. Cuando dos regiones empatan se dan las dos.</p>
 </div>
 <div class="lectura-clinica">
 <p><strong>Los perfiles B se parecen en el ISS y difieren en la edad y el APACHE II.</strong> El ISS mediano está entre 16 y 18 en los cuatro. En cambio, los 32 pacientes con coagulopatía (perfiles coagulopático y tromboinflamatorio) tienen una mediana de 66 años, frente a 52 en el resto, y un APACHE II de 17 frente a 12.</p>
 <p><strong>Qué supone.</strong> Parte de su peor evolución en la Tabla 12b puede deberse a que son mayores. Por eso el contraste principal se hace con modelos que tienen en cuenta la edad y el ISS (apartado <a href="#sec-r-bio" class="quarto-xref">4.3</a>). También encaja con los fármacos: 9 de los 13 pacientes anticoagulados o con doble tratamiento están en estos dos perfiles.</p>
 <p><strong>En la versión A</strong>, F4 y F5 tienen el ISS más alto porque se definen por tener dos o más regiones graves. F3, el grupo aislado con coagulopatía, repite lo visto en la versión B: ISS parecido al de F1 y F2, y APACHE II más alto.</p>
+<p><strong>Tipo de trauma.</strong> El tórax es la región con lesión grave más frecuente en el conjunto (98 de 188, 52,1 %) y en la mayoría de los grupos. El TCE grave lo supera en F2, F5 y el perfil tromboinflamatorio. En el perfil tromboinflamatorio lo tienen 7 de 12 (58,3 %), frente a 34 de 113 (30,1 %) en el controlado. Son grupos pequeños y la diferencia puede deberse al azar, pero conviene tenerla presente al leer la Tabla 12b: el modelo de días libres ya incluye el TCE con AIS ≥ 3 y el de mortalidad, no.</p>
 <p><strong>Hasta dónde llega.</strong> La tabla es descriptiva y no lleva contrastes. El APACHE II no forma parte de los modelos, que ajustan por edad e ISS; aquí sirve para describir la gravedad al ingreso.</p>
 </div>
 <div class="cell">
